@@ -4,7 +4,7 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=rukshethamanalyst&label=Profile views&color=0e75b6&style=flat" alt="rukshethamanalyst" /> </p>
 
-- 🌱 I'm currently learning **Currently Learning Data Analytics | Excel • Power BI • SQL • Python**
+- 🌱 I'm currently learning **Data Analytics | Excel • Power BI • SQL • Python**
 
 - 📫 How to reach me **rukshetham.analyst@gmail.com**
 
